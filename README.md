@@ -35,7 +35,7 @@ Results are displayed in a simple and readable format
 └── README.md
 
 ## Usage
-git clone https://github.com/your-username/ai-code-reviewer
+git clone https://github.com/Lokesh-nainwal/AI-Powered-Code-Reviewer
 cd ai-code-reviewer
 npm install
 npm start
